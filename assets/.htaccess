@@ -1,0 +1,10 @@
+Options -MultiViews
+RewriteEngine On
+
+# Rediriger vers HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Gérer les routes avec index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.html [L]

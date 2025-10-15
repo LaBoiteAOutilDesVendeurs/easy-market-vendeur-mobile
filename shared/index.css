@@ -1,0 +1,834 @@
+/* Styles pour le TabBar responsive */
+.tabbar-container {
+  transition: all 0.3s ease;
+}
+
+.tabbar-container:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive TabBar */
+@media (max-width: 1000px) {
+  .tabbar-container {
+    gap: 50px !important;
+    padding: 0 15px !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .tabbar-container {
+    gap: 30px !important;
+    padding: 0 10px !important;
+  }
+}
+
+@media (max-width: 500px) {
+  .tabbar-container {
+    gap: 10px !important;
+    padding: 0 5px !important;
+    flex-wrap: wrap !important;
+    min-height: 80px !important;
+  }
+
+  .tabbar-item {
+    min-width: 60px !important;
+    max-width: 50% !important;
+    flex: 1 1 50% !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .tabbar-container {
+    gap: 5px !important;
+    padding: 0 2px !important;
+  }
+
+  .tabbar-item {
+    min-width: 50px !important;
+    max-width: 50% !important;
+  }
+}
+
+/* Styles pour le modal personnalisé */
+
+.modal-overlay {
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  border: 2px solid #eee;
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+}
+
+.close-icon-container {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 5px;
+  z-index: 1;
+}
+
+.icon-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.icon-background {
+  width: 80px;
+  height: 80px;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-container {
+  margin-top: 25px;
+  width: 100%;
+}
+
+.ok-button {
+  background-color: #ffd700; /* Couleur jaune */
+  border-radius: 25px;
+  padding: 12px 40px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  border: none;
+}
+
+.ok-button-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Styles pour les inputs sur le web */
+@media (min-width: 960px) {
+  /* Container pour centrer et limiter la largeur des inputs */
+  .auth-input-container {
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  /* Style pour les inputs individuels */
+  .auth-input {
+    max-width: 100%;
+    width: 100%;
+  }
+  /* Style pour les boutons */
+  .auth-button {
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  /* Style pour les checkboxes et liens */
+  .auth-options {
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .modal-content {
+    max-width: 90%;
+    padding: 25px;
+  }
+  .icon-background {
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+  }
+  .ok-button {
+    padding: 10px 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal-content {
+    max-width: 95%;
+    padding: 20px;
+  }
+  .icon-background {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+  }
+  .ok-button {
+    padding: 8px 25px;
+  }
+  .ok-button-text {
+    font-size: 14px;
+  }
+}
+
+/* Styles pour les boutons d'export et d'import */
+.export-button {
+  background-color: #4caf50;
+  border-radius: 8px;
+  padding: 12px 24px;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.export-button:hover {
+  background-color: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.export-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.export-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.import-button {
+  background-color: #2196f3;
+  border-radius: 8px;
+  padding: 12px 24px;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.import-button:hover {
+  background-color: #1976d2;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.export-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.export-loading-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ffffff;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive pour les boutons d'export et d'import */
+@media (max-width: 768px) {
+  .export-button,
+  .import-button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .export-button,
+  .import-button {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}
+
+/* Styles pour les boutons d'export */
+.export-button {
+  background-color: #4caf50;
+  border-radius: 8px;
+  padding: 12px 24px;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.export-button:hover {
+  background-color: #45a049;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.export-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.export-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.export-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.export-loading-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ffffff;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive pour les boutons d'export */
+@media (max-width: 768px) {
+  .export-button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .export-button {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}
+
+/* Styles pour éviter le gel lors des suppressions */
+.modal-overlay {
+  will-change: opacity;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.modal-content {
+  will-change: transform;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Optimisation des animations pour éviter le gel */
+.confirmation-modal {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Styles pour les boutons de suppression */
+.delete-button {
+  transition: all 0.2s ease-in-out;
+  transform: translateZ(0);
+}
+
+.delete-button:active {
+  transform: scale(0.95) translateZ(0);
+}
+
+/* Optimisation pour les listes de commandes */
+.orders-list {
+  will-change: scroll-position;
+  transform: translateZ(0);
+}
+
+.orders-list-item {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+/* Styles pour les loaders */
+.loader-container {
+  will-change: opacity;
+  transition: opacity 0.2s ease-in-out;
+}
+
+/* Optimisation pour les états de chargement */
+.loading-state {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Styles pour éviter les re-renders inutiles */
+.stable-component {
+  contain: layout style paint;
+}
+
+/* Styles pour le bouton de suppression de couleur */
+.color-remove-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ff0000;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 8px;
+}
+
+.color-remove-button:hover {
+  background-color: #cc0000;
+  transform: scale(1.1);
+}
+
+.color-remove-button:active {
+  transform: scale(0.95);
+}
+
+/* Responsive pour le bouton de suppression de couleur */
+@media (max-width: 768px) {
+  .color-remove-button {
+    width: 18px;
+    height: 18px;
+    margin-left: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .color-remove-button {
+    width: 16px;
+    height: 16px;
+    margin-left: 4px;
+  }
+}
+
+/* Styles pour l'affichage de la couleur avec bouton de suppression */
+.color-display-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.color-preview {
+  width: 70px;
+  height: 20px;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+/* Responsive pour l'affichage de la couleur */
+@media (max-width: 768px) {
+  .color-preview {
+    width: 60px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .color-preview {
+    width: 50px;
+    height: 16px;
+  }
+}
+
+/* Styles pour le nouveau composant ColorInput */
+.color-input-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0;
+}
+
+.color-input-field {
+  flex: 1;
+  position: relative;
+}
+
+.color-remove-button-new {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ff0000;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+  border: none;
+  outline: none;
+}
+
+.color-remove-button-new:hover {
+  background-color: #cc0000;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.color-remove-button-new:active {
+  transform: scale(0.95);
+}
+
+.color-remove-button-new:focus {
+  outline: 2px solid #ff6666;
+  outline-offset: 2px;
+}
+
+/* Responsive pour le nouveau bouton */
+@media (max-width: 768px) {
+  .color-remove-button-new {
+    width: 28px;
+    height: 28px;
+  }
+
+  .color-input-container {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .color-remove-button-new {
+    width: 26px;
+    height: 26px;
+  }
+
+  .color-input-container {
+    gap: 6px;
+  }
+}
+
+/* Animation pour l'apparition du bouton */
+.color-remove-button-new {
+  animation: fadeInScale 0.3s ease-out;
+}
+
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Styles pour harmoniser les sections de la page d'accueil */
+.dashboard-section-title {
+  font-size: 18px;
+  font-weight: 300;
+  margin: 10px 0;
+  color: #000;
+  font-family: "Montserrat", sans-serif;
+}
+
+.dashboard-section-container {
+  margin: 5px 0 20px 0;
+}
+
+.dashboard-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.dashboard-section-title-text {
+  font-size: 18px;
+  font-weight: 300;
+  color: #000;
+  font-family: "Montserrat", sans-serif;
+}
+
+.dashboard-section-see-more {
+  font-size: 14px;
+  color: #e58924;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.dashboard-section-see-more:hover {
+  color: #d17a1a;
+}
+
+/* Responsive pour les sections du dashboard */
+@media (max-width: 768px) {
+  .dashboard-section-title {
+    font-size: 16px;
+  }
+
+  .dashboard-section-title-text {
+    font-size: 16px;
+  }
+
+  .dashboard-section-see-more {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-section-title {
+    font-size: 15px;
+  }
+
+  .dashboard-section-title-text {
+    font-size: 15px;
+  }
+
+  .dashboard-section-see-more {
+    font-size: 12px;
+  }
+}
+
+/* ===== STYLES POUR LA GESTION DU CLAVIER MOBILE ===== */
+
+/* Amélioration de l'expérience utilisateur avec le clavier */
+.keyboard-aware-container {
+  /* Assurer que le contenu est visible même avec le clavier */
+  min-height: 100vh;
+  /* Éviter les débordements horizontaux */
+  overflow-x: hidden;
+  /* Améliorer le défilement */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Styles pour les formulaires sur mobile */
+.mobile-form-container {
+  /* Espacement pour éviter que le clavier masque le contenu */
+  padding-bottom: 20px;
+  /* Assurer un défilement fluide */
+  scroll-behavior: smooth;
+}
+
+/* Amélioration des inputs sur mobile */
+.mobile-input {
+  /* Taille de police adaptée au mobile */
+  font-size: 16px !important;
+  /* Éviter le zoom automatique sur iOS */
+  -webkit-text-size-adjust: 100%;
+  /* Améliorer la lisibilité */
+  line-height: 1.4;
+  /* Padding pour une meilleure zone de toucher */
+  padding: 12px 16px;
+  /* Bordure visible pour l'accessibilité */
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  /* Transition fluide */
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mobile-input:focus {
+  /* Bordure colorée au focus */
+  border-color: #e58924;
+  /* Ombre subtile */
+  box-shadow: 0 0 0 3px rgba(229, 137, 36, 0.1);
+  /* Supprimer l'outline par défaut */
+  outline: none;
+}
+
+/* Styles pour les boutons sur mobile */
+.mobile-button {
+  /* Taille minimale pour une bonne zone de toucher */
+  min-height: 44px;
+  min-width: 44px;
+  /* Padding généreux */
+  padding: 12px 24px;
+  /* Police lisible */
+  font-size: 16px;
+  font-weight: 600;
+  /* Bordure arrondie */
+  border-radius: 8px;
+  /* Transition fluide */
+  transition: all 0.2s ease;
+  /* Curseur pointer */
+  cursor: pointer;
+  /* Éviter la sélection de texte */
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.mobile-button:active {
+  /* Effet de pression */
+  transform: scale(0.98);
+}
+
+/* Styles pour les zones de défilement */
+.scrollable-content {
+  /* Défilement fluide */
+  -webkit-overflow-scrolling: touch;
+  /* Masquer la barre de défilement sur mobile */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollable-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* Amélioration de l'accessibilité */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Focus visible pour l'accessibilité */
+.focus-visible:focus {
+  outline: 2px solid #e58924;
+  outline-offset: 2px;
+}
+
+/* Styles pour les modales sur mobile */
+.mobile-modal {
+  /* Assurer que la modale est visible */
+  z-index: 1000;
+  /* Centrage parfait */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Padding pour éviter les bords */
+  padding: 20px;
+  /* Hauteur complète */
+  min-height: 100vh;
+}
+
+.mobile-modal-content {
+  /* Largeur adaptative */
+  width: 100%;
+  max-width: 500px;
+  /* Hauteur maximale avec défilement */
+  max-height: 90vh;
+  /* Défilement si nécessaire */
+  overflow-y: auto;
+  /* Background */
+  background: white;
+  /* Bordure arrondie */
+  border-radius: 16px;
+  /* Ombre */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  /* Padding interne */
+  padding: 24px;
+}
+
+/* Responsive pour les très petits écrans */
+@media (max-width: 320px) {
+  .mobile-input {
+    font-size: 14px !important;
+    padding: 10px 12px;
+  }
+
+  .mobile-button {
+    font-size: 14px;
+    padding: 10px 20px;
+    min-height: 40px;
+  }
+
+  .mobile-modal-content {
+    padding: 16px;
+    border-radius: 12px;
+  }
+}
+
+/* Styles pour les champs de saisie avec clavier numérique */
+.numeric-input {
+  /* Clavier numérique sur mobile */
+  -webkit-appearance: none;
+  -moz-appearance: textfield;
+}
+
+.numeric-input::-webkit-outer-spin-button,
+.numeric-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Amélioration de l'expérience de défilement */
+.smooth-scroll {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Styles pour les zones de texte multilignes */
+.multiline-input {
+  /* Hauteur minimale */
+  min-height: 80px;
+  /* Resize vertical uniquement */
+  resize: vertical;
+  /* Police monospace pour la cohérence */
+  font-family: inherit;
+  /* Ligne de base */
+  line-height: 1.5;
+}
+
+/* Animation pour les transitions de clavier */
+@keyframes keyboardSlideUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50px);
+  }
+}
+
+@keyframes keyboardSlideDown {
+  from {
+    transform: translateY(-50px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.keyboard-slide-up {
+  animation: keyboardSlideUp 0.3s ease-out;
+}
+
+.keyboard-slide-down {
+  animation: keyboardSlideDown 0.3s ease-out;
+}

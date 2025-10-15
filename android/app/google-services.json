@@ -1,0 +1,334 @@
+{
+  "project_info": {
+    "project_number": "448156817557",
+    "project_id": "easy-pm",
+    "storage_bucket": "easy-pm.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:338407e97efcc89a1fe39c",
+        "android_client_info": {
+          "package_name": "com.Kanimo.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:761c0f5a1b5479b21fe39c",
+        "android_client_info": {
+          "package_name": "com.controlfer.be"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:07110dc6e6d3440f1fe39c",
+        "android_client_info": {
+          "package_name": "com.controlfer.bu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:f2dcde814cefbcf81fe39c",
+        "android_client_info": {
+          "package_name": "com.controlfer.ma"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:ee25d9746d77bf951fe39c",
+        "android_client_info": {
+          "package_name": "com.controlfer.sn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:0f5bd34b9ec1e1c71fe39c",
+        "android_client_info": {
+          "package_name": "com.easymarketpro.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:5a799d16b3d3d58b1fe39c",
+        "android_client_info": {
+          "package_name": "com.easypm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:13071d026ca6328b1fe39c",
+        "android_client_info": {
+          "package_name": "com.joyatwork.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448156817557:android:a67fe1c673a38ece1fe39c",
+        "android_client_info": {
+          "package_name": "com.speero"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6FoXQXR3KMpR4YSkfLZM5d61O-9BTGTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "448156817557-ap1to6bq1g14r6uh2p9mlidmqsdnisud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "448156817557-mei5s15hivkq3tgs4vpf0o3bl4pbi01m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "io.joyatwork.dev"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
